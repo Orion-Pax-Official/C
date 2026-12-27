@@ -7,7 +7,7 @@ int main() {
     scanf("%s", s1);
     printf("Enter second string (s2): ");
     scanf("%s", s2);
-    printf("\nLength of s2 = %d\n", mystrlen(s2));
+    printf("Length of s2 = %d\n", mystrlen(s2));
     mystrcpy(s3, s2);
     printf("Copied s3 = %s\n", s3);
     mystrcat(s1, s2);
