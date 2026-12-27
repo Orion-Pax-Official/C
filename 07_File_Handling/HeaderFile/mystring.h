@@ -1,6 +1,4 @@
-#ifndef MYSTRING_H
-#define MYSTRING_H
-
+#include <stdio.h>
 // 1. Find length of string
 int mystrlen(char str[]) {
     int i = 0;
@@ -80,5 +78,3 @@ void mystrlwr(char str[]) {
         i++;
     }
 }
-
-#endif
